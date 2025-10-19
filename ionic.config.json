@@ -1,0 +1,7 @@
+{
+  "name": "splashConsulta",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
